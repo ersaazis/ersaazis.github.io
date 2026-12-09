@@ -80,7 +80,7 @@
         "Spearheaded the recovery, stabilization, and performance acceleration of a critical application stagnant for 3 years, successfully bringing it to production readiness by implementing Kubernetes orchestration, end-to-end observability, and tightened security controls.",
         "Successfully reduced cloud infrastructure operational costs by up to 30% through Kubernetes implementation, resource scaling utilization, and compute efficiency.",
         "Led company’s architectural transition from traditional Virtual Machines (VMs) to container-based environment using Docker; mentored engineering team in restructuring services to decouple stateless and stateful applications, establishing standardized Docker starter packs ensuring environment parity.",
-        "Designed and managed production cloud infrastructure on DigitalOcean, including DigitalOcean Kubernetes (DOKS), Droplets, and Spaces Object Storage, provisioned via modular Terraform automation and Ansible.
+        "Designed and managed production cloud infrastructure on DigitalOcean, including DigitalOcean Kubernetes (DOKS), Droplets, and Spaces Object Storage, provisioned via modular Terraform automation and Ansible.",
         "Architected automated CI/CD and GitOps deployment pipelines using GitHub Actions and Argo CD, consistently cutting application release execution time to under 2 minutes.",
         "Implemented full-stack observability using the Grafana LGTM stack (Loki, Grafana, Tempo, Mimir) and Grafana Alloy to deeply identify root causes of performance bottlenecks, eliminate recurring stability issues, and unify logs, metrics, and traces."
       ]
